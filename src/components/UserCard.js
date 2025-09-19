@@ -1,7 +1,7 @@
 import React from 'react';
 
 const UserCard = ({ user }) => {
-  const avatarUrl = `https://avatars.dicebear.com/v2/avataaars/${user.username}.svg?options[mood][]=happy`;
+  const avatarUrl = `https://api.dicebear.com/8.x/avataaars/svg?seed=${user.username}&mouth=smile`;
   const address = `${user.address.street}, ${user.address.suite}, ${user.address.city}, ${user.address.zipcode}`;
 
   return (
